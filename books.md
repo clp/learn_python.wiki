@@ -1,7 +1,7 @@
 Some books with short reviews, eg, an annotated bibliography.
 
 **Automate the Boring Stuff with Python, Practical Programming for Total Beginners**, Al Sweigart, 2015, 479 pages.
-* Good starting book, with lots of sample code and details to help more advanced readers.
+* Good starting book, with lots of sample code and details to help beginners and more advanced readers.
 * Part 2, Automating Tasks includes sizable sections on regular expressions; web scraping; debugging; working with Excel, PDF, Word, CSV, and JSON data; email; and GUI automation of keyboard and mouse.
 
 **Hello! Python**, Anthony Briggs, 2012, 398 pages.
