@@ -1,15 +1,17 @@
-Welcome to the learn_python wiki.  This github.com/clp/ wiki holds useful data discovered while learning Python.
+Welcome to the learn_python wiki.  This github.com/clp/ wiki holds useful data for learning Python.
 
 Topics
-* Code samples
+* Code Samples
 * Events
- * Local meetings, San Francisco Peninsula area
+ * Local Meetings, San Francisco Peninsula area
  * [Webinars](Webinars)
 * FAQ
 * Resources
  * [Books](Books)
- * Courses
- * Web sites
-* Testing, TDD
-* Tools
+ * [Courses](Courses)
+ * [Web Sites](Web_sites)
+* Testing
+ * [Automated Testing](Automated_Testing)
+ * [Test-Driven Development](Test-Driven_Development)
+* [Tools](Tools)
 
