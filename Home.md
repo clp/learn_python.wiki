@@ -4,10 +4,10 @@ Topics
 * Code samples
 * Events
  * Local meetings, San Francisco Peninsula area
- * Webinars
+ * [Webinars](Webinars)
 * FAQ
 * Resources
- * [Books](books)
+ * [Books](Books)
  * Courses
  * Web sites
 * Testing, TDD
