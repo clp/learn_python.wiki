@@ -13,5 +13,6 @@ Topics
 * Testing
  * [Automated Testing](Automated_Testing)
  * [Test-Driven Development](Test-Driven_Development)
+* [Tips](Tips)
 * [Tools](Tools)
 
