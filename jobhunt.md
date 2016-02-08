@@ -1,22 +1,6 @@
 
 
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
 <html>
- <head>
-  <title>Links for job hunt</title>
-
-  <!-- Changed href to "../kbase/..."; see if it works.
-  Also for favicon lines below.
-  -->
-  <link rel="stylesheet" href="../kbase/css/tt2.css" />
-  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
-  <meta name="robots" content="all" />
-   
-   <!-- 2006.04.03-clp: Add links to show favicon. -->
-   <link rel ="icon"          href="../favicon.ico" type="image/x-icon">
-   <link rel ="shortcut icon" href="../favicon.ico" type="image/x-icon">
-
- </head>
  
  <body bgcolor="#FFFFFF" 
        text="#000000" link="#00AAF0" 
@@ -144,8 +128,8 @@ See open source code repositories & join a project.
 
 <h4>About the author</h4>
     For a current resume, please email a request to
-    <br/>clp301 -at- poda -dot- net
-    <br/>See C L Poda at <a href="http://www.linkedin.com">LinkedIn</a> 
+    clp302 -at- poda -dot- net
+    See C L Poda at <a href="http://www.linkedin.com">LinkedIn</a> 
 
 <p>weblinks_jobhunt.html last modified 23:30 15-Mar-2010
 </p>
