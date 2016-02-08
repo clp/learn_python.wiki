@@ -11,7 +11,7 @@
 -->
 <li  class="L2" >Join or start a software or documentation project at an online service. <ol>
 <li  class="L3" >Learn about open source.
-<li  class="L3" >See github.com, bitbucket.org, sourceforge.net & learn how it works; there are others. <ol>
+<li  class="L3" >See github.com, bitbucket.org, sourceforge.net & learn how they work; there are others. <ol>
 <li  class="L4" >Search wikipedia for open source software hosting facilities. </ol>
 <li  class="L3" >Find an existing project that interests you.
 <li  class="L3" >Be open about your skill level & interest in finding a mentor.
