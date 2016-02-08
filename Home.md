@@ -6,6 +6,7 @@ Topics
  * Local Meetings, San Francisco Peninsula area
  * [Webinars](Webinars)
 * FAQ
+* [Jobs](Job hunting, getting experience)
 * Resources
  * [Books](Books)
  * [Courses](Courses)
