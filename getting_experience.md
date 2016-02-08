@@ -11,7 +11,7 @@
 -->
 <li  class="L2" >Join or start a software or documentation project at an online service. <ol>
 <li  class="L3" >Learn about open source.
-<li  class="L3" >See sourceforge.net & learn how it works; there are others. <ol>
+<li  class="L3" >See github.com, bitbucket.org, sourceforge.net & learn how it works; there are others. <ol>
 <li  class="L4" >Search wikipedia for open source software hosting facilities. </ol>
 <li  class="L3" >Find an existing project that interests you.
 <li  class="L3" >Be open about your skill level & interest in finding a mentor.
@@ -25,8 +25,7 @@
 <li  class="L3" >Read the source code and understand it. <ol>
 <li  class="L4" >Add your own comments if needed. </ol>
 <li  class="L3" >Write unit test code for modules you understand.
-<li  class="L3" >Suggest code improvements.
-<li  class="L3" >Show the team you are serious and get permission to edit code. </ol>
+<li  class="L3" >Show the team you are serious, and eventually get permission to edit code. </ol>
 <li  class="L2" >Port s/w that you like to a different o/s. <ol>
 <li  class="L3" >Java s/w should be cross-platform.
 <li  class="L3" >Run some Java s/w on both o/s's & see what can be improved.
@@ -34,14 +33,14 @@
 <li  class="L3" >Write code to test the fix. </ol>
 <li  class="L2" >Learn tools that help to make s/w products: <ol>
 <li  class="L3" >Write code: editor, IDE.
-<li  class="L3" >Build product: version control, build tools.
-<li  class="L3" >Test code: unit test, system test, GUI test.
+<li  class="L3" >Build product: version control, code-building tools like make.
+<li  class="L3" >Test code: unit test, functional test, system test, GUI test.
 <li  class="L3" >Support product: bug dbase, wiki, email, IM.
 <li  class="L3" >Document product: editor, layout, formatter, illustrator. </ol>
 <li  class="L2" >Find good tools; become an expert user. <ol>
 <li  class="L3" >Start with popular tools in your favorite platform.
-<li  class="L3" >Eg, Search indeed.com for Java jobs. <ol>
-<li  class="L4" >See what other tools, packages, techniques are listed.
+<li  class="L3" >Eg, Search indeed.com for jobs. <ol>
+<li  class="L4" >See what languages, tools, packages, techniques are listed.
 <li  class="L4" >Some employers list both required and desired knowledge for a job. </ol>
 <li  class="L3" >Eg, search tigris.org & other repositories. <ol>
 <li  class="L4" >They collect stats on downloads, project activity.
@@ -55,17 +54,17 @@
 <li  class="L4" >See How to ask questions the smart way:
 <li  class="L4" >http://catb.org/~esr/faqs/smart-questions.html </ol>
 <li  class="L3" >Attend physical meetings to make personal contacts. <ol>
-<li  class="L4" >Better than virtual meetings for newbies. </ol>
+<li  class="L4" >May be better than virtual meetings for newbies. </ol>
 </ol>
 <li  class="L2" >Become an expert in a technology or topic of interest. <ol>
 <li  class="L3" >Start small & expand in depth & breadth.
-<li  class="L3" >Eg, write cross-platform GUI code in Java.
+<li  class="L3" >Eg, write cross-platform GUI code.
 <li  class="L3" >Maybe add some help pages to a GUI app that has none.
 <li  class="L3" >Maybe begin with existing s/w that has a poor or old GUI.
-<li  class="L3" >Maybe start w/ an old app & upgrade it to newer Java.
-<li  class="L3" >Maybe upgrade a CLI app to Java. </ol>
+<li  class="L3" >Maybe start w/ an old app & upgrade it to newer s/w.
+<li  class="L3" >Maybe upgrade a CLI app. </ol>
 <li  class="L2" >Look for work at online contract sites. <ol>
-<li  class="L3" >Eg, odesk, rentACoder, ExpertsExchange, craigslist.
+<li  class="L3" >Eg, upwork, rentACoder, ExpertsExchange, craigslist.
 <li  class="L3" >Build a reputation over time.
 <li  class="L3" >Understand the legal issues: who owns your product. </ol>
 <li  class="L2" >Be aware: There is no shortage of people who will take advantage of you.
@@ -78,19 +77,19 @@
 <li  class="L3" >Maybe start a weblog; use a service that has writers you follow.
 <li  class="L3" >Maybe start your own web site at your ISP (if allowed).
 <li  class="L3" >Keep all data backed up locally so you always have it. <ol>
-<li  class="L4" >Know how to get your gmail, LI info, weblog content on a local disk. </ol>
+<li  class="L4" >Know how to get your gmail, LI info, weblog content copied onto a local disk. </ol>
 <li  class="L3" >Be ready to move elsewhere when the situation changes. <ol>
 <li  class="L4" >ISP servers go down; legal terms change without notice; prices rise.
-<li  class="L4" >You need more capacity than they have. </ol>
+<li  class="L4" >Maybe you will need more capacity than they have. </ol>
 <li  class="L3" >Be sure you own the content & domain name, if that is important to you.
-<li  class="L3" >Answer questions at online forums on topics you know. <ol>
+<li  class="L3" >Answer questions at online forums on topics you know, eg, stackoverflow.com. <ol>
 <li  class="L4" >After a few months you can show a significant record of contributions.
 <li  class="L4" >Take snapshots of your work & have available on your own site.
 <li  class="L4" >If the site disappears, you will have your own record. </ol>
 </ol>
 <li  class="L2" >Teach and tutor. <ol>
 <li  class="L3" >Many people want to learn & you can help them.
-<li  class="L3" >While studying Java 2, you can help Java 1 students.
+<li  class="L3" >While studying Java level 2, you can help Java level 1 students.
 <li  class="L3" >Build a study group in your current class.
 <li  class="L3" >Ask & answer questions, in a way that helps people learn.
 <li  class="L3" >Ask for a job reference from teachers & students.
@@ -129,7 +128,7 @@
 <li  class="L3" >Be quick; but being right is often better. </ol>
 <li  class="L2" >Spread the knowledge. <ol>
 <li  class="L3" >Many people cannot operate a computer, search the web, find help online.
-<li  class="L3" >If people need a system, find cheap or free computers. <ol>
+<li  class="L3" >If people need a computer, find cheap or free computers. <ol>
 <li  class="L4" >Lots of older gear can run Linux, do web & email w/ free s/w. <ol>
 <li  class="L5" >Avoid the Microsoft tax. </ol>
 <li  class="L4" >For s/w: see Knoppix; distrowatch.com; local user groups.
