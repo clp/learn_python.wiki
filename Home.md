@@ -1,6 +1,7 @@
 Welcome to the learn_python wiki.  This github.com/clp/ wiki holds useful data for learning Python.
 
 Topics
+* Beginners
 * Code Samples
 * Events
  * Local Meetings, San Francisco Peninsula area
