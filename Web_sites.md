@@ -10,4 +10,4 @@
 
 * [stackoverflow](http://stackoverflow.com/)  Community site, ask questions, provide answers.  howdoi is a command-line i/f to it written in Python.
 
-
+* [Teach Yourself: Links to books, courses](http://teachyourselftocode.com/python/links/58); tagged for beginner, intermediate, advanced
