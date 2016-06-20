@@ -79,7 +79,7 @@
     	python tname.py: Shows '__main__'
     	python -m tname.py: Shows 'tname'
     	Inside ipython, try 'import tname' then 'run tname'.
-    		Don't know how to do this inside the simpler 'python' shell.
+    		TBD, Don't know how to do this inside the simpler 'python' shell.
     		print tname.__name__
     Common mistake: TypeError: not enough arguments for format string
     	Soln: Wrap the args tuple for print cmd using format string w/ parentheses.
@@ -107,9 +107,11 @@
     Tools
     	Testing, Robot Framework
     	howdoi: Search stackoverflow.com answers from CLI.
-    		Some details under 'Find help ...'.
-    	IDE: pycharm
+    		Some details at the 'Find help ...' section above.
+    	IDE: pycharm; download from https://www.jetbrains.com/pycharm/download/
     Techniques
     	README-driven-dev: http://tom.preston-werner.com/2010/08/23/readme-driven-development.html
+    		Write the README file first as a spec, then write the code.
+
     
 ***
