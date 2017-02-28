@@ -1,4 +1,4 @@
-Some books with short reviews, eg, an annotated bibliography.
+Some books with short reviews, ie, an annotated bibliography.
 
 **Automate the Boring Stuff with Python, Practical Programming for Total Beginners**, Al Sweigart, 2015, 479 pages.
 * Good starting book, with lots of sample code and details to help beginners and more advanced readers.
@@ -21,3 +21,8 @@ Some books with short reviews, eg, an annotated bibliography.
 * Nice section on debugging at the end of each chapter.
 * Free online: http://www.greenteapress.com/thinkpython/thinkpython.html
 
+**The Architecture of Open Source Applications**, edited by Amy Brown & Greg Wilson.
+* A series, now four books, offering explanations of complex s/w by authors; some Python projects are included.
+* The latest edition is "500 Lines or Less".
+* "If you are a junior developer, and want to learn how your more experienced colleagues think, these books are the place to start. If you are an intermediate or senior developer, and want to see how your peers have solved hard design problems, these books can help you too."
+* Free online: http://aosabook.org/en/index.html
