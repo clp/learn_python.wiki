@@ -1,4 +1,6 @@
-Welcome to the learn_python wiki.  This github.com/clp/ wiki holds useful data for learning Python.
+Welcome to my learn_python wiki.  This github.com/clp/ wiki holds useful general data for learning Python.
+
+See info about specific subprojects under the learn_python project at this [Github Pages site](http://clp.github.io/learn_python/).
 
 Topics
 * [Beginners](Beginners)
